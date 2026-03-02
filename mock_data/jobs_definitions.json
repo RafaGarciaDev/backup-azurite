@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "exported_at": "2026-03-01T00:00:00",
+  "jobs": [
+    {"job_id": "JOB001", "name": "ETL_VENDAS_DIARIO", "schedule": "0 1 * * *", "folder": "PRODUCAO", "command": "python /opt/etl/vendas.py"},
+    {"job_id": "JOB002", "name": "ETL_FINANCEIRO_MENSAL", "schedule": "0 2 1 * *", "folder": "FINANCEIRO", "command": "python /opt/etl/financeiro.py"},
+    {"job_id": "JOB003", "name": "BACKUP_DB_NOTURNO", "schedule": "0 0 * * *", "folder": "INFRA", "command": "bash /opt/scripts/backup_db.sh"}
+  ]
+}
